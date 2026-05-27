@@ -1,0 +1,16 @@
+programa {
+  funcao inicio() {
+    inteiro velocidade_atual, CUSTO = 80
+    escreva ("Qual é a sua velocidade? ")
+    leia (velocidade_atual)
+
+
+    se (velocidade_atual <= CUSTO) {
+    escreva("tranquilo ")
+    velocidade_atual = velocidade_atual - CUSTO
+  } senao {
+    escreva ("preso ")  
+  }
+
+  }
+}

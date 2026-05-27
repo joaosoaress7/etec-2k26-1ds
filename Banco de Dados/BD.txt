@@ -1,0 +1,13 @@
+CREATE TABLE quarto(
+id_quarto SERIAL PRIMARY KEY
+numero INT,
+leitos INT
+);
+CREATE TABLE paciente (
+ id serial PRIMARY KEY,
+ nome VARCHAR (100),
+data_nascimento date
+id_quarto  INT REFERENCES quarto(id_quarto)
+);
+
+																																																	

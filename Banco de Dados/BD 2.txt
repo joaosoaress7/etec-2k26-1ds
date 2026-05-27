@@ -1,0 +1,18 @@
+CREATE TABLE editora(
+id_editora SERIAL PRIMARY KEY,
+nome VARCHAR (100),
+);
+
+CREATE TABLE autor (
+id_autor SERIAL PRIMARY KEY,
+nome VARCHAR(100),
+data_nascimento DATE,
+biografia VARCHAR(500),
+);
+
+CREATE TABLE livro(
+id_ISBN SERIAL PRIMARY KEY,
+nome_obra VARCHAR (100),
+id_autor VARCHAR(100) REFERENCES autor (id_autor)
+id_editora VARCHAR(100) REFERENCES editora (id_editora)
+);

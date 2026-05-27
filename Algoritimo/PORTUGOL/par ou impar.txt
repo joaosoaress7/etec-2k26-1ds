@@ -1,0 +1,17 @@
+programa {
+  funcao inicio() {
+    inteiro n, nf
+
+    escreva("Me fale um numero: ")
+    leia(n)
+
+    nf= n % 2
+
+    se (nf == 1) {
+       escreva ("Seu numero e impar")
+    }
+    senao {
+      escreva("seu numero e par")
+    }
+  }
+}

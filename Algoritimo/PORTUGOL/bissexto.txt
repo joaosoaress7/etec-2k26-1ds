@@ -1,0 +1,13 @@
+programa {
+  funcao inicio() {
+    inteiro ano, bissexto
+    escreva(" Em que ano estamos? ")
+    leia(ano)
+    bissexto = ano % 4
+    se(bissexto == 1) {
+      escreva("o ano nao é bissexto ")
+  } senao {
+escreva(" o ano é bissexto")
+  }
+}
+}

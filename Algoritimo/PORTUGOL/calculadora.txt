@@ -1,0 +1,29 @@
+programa {
+  funcao inicio() {
+    real n1, n2
+    cadeia operacao
+
+    escreva ("Digite um número ")
+    leia(n1)
+    escreva("Digite outro número ")
+    leia(n2)
+    escreva("Qual operação deseja usar? ")
+    leia(operacao)
+
+    se(operacao == "+")
+    escreva("O resultado é ", n1+n2)
+
+    senao se(operacao == "-")
+    escreva("O resultado é ", n1-n2)
+
+        senao se(operacao == "/")
+    escreva("O resultado é ", n1/n2)
+    
+        senao se(operacao == "*")
+    escreva("O resultado é ", n1*n2)
+
+    senao
+    escreva("operação desconhecida")
+    
+  }
+}
